@@ -598,6 +598,14 @@
       "sent_at": "2026-11-22T06:27:03.144901+00:00",
       "nudge_sent": true,
       "summary_sent": true
+    },
+    {
+      "date": "2026-11-29",
+      "message_id": 170,
+      "paid": [],
+      "sent_at": "2026-11-29T08:40:17.311950+00:00",
+      "nudge_sent": false,
+      "summary_sent": false
     }
   ]
 }
