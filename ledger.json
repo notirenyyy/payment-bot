@@ -608,7 +608,7 @@
         "@limmxy"
       ],
       "sent_at": "2026-11-29T08:40:17.311950+00:00",
-      "nudge_sent": false,
+      "nudge_sent": true,
       "summary_sent": false
     }
   ]
