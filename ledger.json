@@ -605,11 +605,12 @@
       "paid": [
         "@notirenyyy",
         "@ilyisabel",
-        "@limmxy"
+        "@limmxy",
+        "@mienions_ra"
       ],
       "sent_at": "2026-11-29T08:40:17.311950+00:00",
       "nudge_sent": true,
-      "summary_sent": false
+      "summary_sent": true
     }
   ]
 }
