@@ -621,7 +621,7 @@
         "@notirenyyy"
       ],
       "sent_at": "2026-12-06T08:57:55.495783+00:00",
-      "nudge_sent": false,
+      "nudge_sent": true,
       "summary_sent": false
     }
   ]
