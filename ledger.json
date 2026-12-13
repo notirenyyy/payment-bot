@@ -624,6 +624,14 @@
       "sent_at": "2026-12-06T08:57:55.495783+00:00",
       "nudge_sent": true,
       "summary_sent": true
+    },
+    {
+      "date": "2026-12-13",
+      "message_id": 182,
+      "paid": [],
+      "sent_at": "2026-12-13T08:08:21.969334+00:00",
+      "nudge_sent": false,
+      "summary_sent": false
     }
   ]
 }
