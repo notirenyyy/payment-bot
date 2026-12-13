@@ -628,7 +628,9 @@
     {
       "date": "2026-12-13",
       "message_id": 182,
-      "paid": [],
+      "paid": [
+        "@ilyisabel"
+      ],
       "sent_at": "2026-12-13T08:08:21.969334+00:00",
       "nudge_sent": false,
       "summary_sent": false
