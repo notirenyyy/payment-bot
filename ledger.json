@@ -633,7 +633,7 @@
         "@notirenyyy"
       ],
       "sent_at": "2026-12-13T08:08:21.969334+00:00",
-      "nudge_sent": false,
+      "nudge_sent": true,
       "summary_sent": false
     }
   ]
