@@ -631,11 +631,12 @@
       "paid": [
         "@ilyisabel",
         "@notirenyyy",
-        "@mienions_ra"
+        "@mienions_ra",
+        "@limmxy"
       ],
       "sent_at": "2026-12-13T08:08:21.969334+00:00",
       "nudge_sent": true,
-      "summary_sent": false
+      "summary_sent": true
     }
   ]
 }

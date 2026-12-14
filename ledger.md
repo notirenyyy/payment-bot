@@ -52,6 +52,6 @@ Weekly amount: **$10 each** ($40 total)
 | 22 Nov 2026 | ✅ Full ($40) | @mienions_ra, @notirenyyy, @ilyisabel, @limmxy |
 | 29 Nov 2026 | ✅ Full ($40) | @notirenyyy, @ilyisabel, @limmxy, @mienions_ra |
 | 06 Dec 2026 | ✅ Full ($40) | @ilyisabel, @limmxy, @notirenyyy, @mienions_ra |
-| 13 Dec 2026 | ⚠️ Partial (3/4) | @ilyisabel, @notirenyyy, @mienions_ra |
+| 13 Dec 2026 | ✅ Full ($40) | @ilyisabel, @notirenyyy, @mienions_ra, @limmxy |
 
-_Last updated: 2026-12-14 19:09 SGT_
+_Last updated: 2026-12-14 22:51 SGT_
