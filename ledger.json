@@ -660,7 +660,7 @@
         "@mienions_ra"
       ],
       "sent_at": "2026-12-27T09:20:32.648649+00:00",
-      "nudge_sent": false,
+      "nudge_sent": true,
       "summary_sent": false
     }
   ]
